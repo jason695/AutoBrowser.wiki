@@ -1,17 +1,17 @@
 Welcome to the AutoBrowser wiki!
 # 打卡記錄:
-* MAIL通知,寄件者為SQLDB@sinopac.com,透過10.11.6.34的DB發送
-* LOG留存,路徑為C:\AutoBrowser_log\AutoBrowser_log.txt
-* 畫面備份,路徑為C:\AutoBrowser_log\screenYYYYMMDD.jpg
+* 1)MAIL通知,寄件者為SQLDB@sinopac.com,透過10.11.6.34的DB發送
+* 2)LOG留存,路徑為C:\AutoBrowser_log\AutoBrowser_log.txt
+* 3)畫面備份,路徑為C:\AutoBrowser_log\screenYYYYMMDD.jpg
 
 ------------------------------
 # 修改記錄:
 ## @20170201 (V2.4.3)
 * 1)在啟動時,取回檔案至本機(注意效能問題)
 * 2)下拉選單的讀檔順序為: 遠端1 > 遠端2 > 本機
-  遠端1:\\10.11.22.51\d$\113720\list_p.txt --> path1
-  遠端2:\\10.11.34.172\c$\list_p.txt --> path2
-  本機:C:\\AutoBrowser_log\\list_p.txt --> path3
+  * * 遠端1:\\10.11.22.51\d$\113720\list_p.txt --> path1
+  * * 遠端2:\\10.11.34.172\c$\list_p.txt --> path2
+  * * 本機:C:\\AutoBrowser_log\\list_p.txt --> path3
 
 ## @20170201 (V2.4.4)
 * 1)加快開啟速度,連線磁碟改非同步
@@ -24,23 +24,23 @@ Welcome to the AutoBrowser wiki!
 * 1)加入github (https://github.com/jason695/AutoBrowser.git)
 * 2)名單檔同步機制.jpg
 帳密會儲存地點、取用的優先順序如下
-	1.使用遠端1連線 --> "10.11.34.172"
-	2.使用遠端2連線 --> "10.11.22.51"   
-	3.使用本機連線
+	* * 1.使用遠端1連線 --> "10.11.34.172"
+	* * 2.使用遠端2連線 --> "10.11.22.51"   
+	* * 3.使用本機連線
 
 指令為:
 net use \\@remoteHost @passWord /user:@userName 
 
-V2.4.4.1會因為有已設定遠端磁碟已而無法使用
-V2.4.4.2已解決此問題
+* * V2.4.4.1會因為有已設定遠端磁碟已而無法使用
+* * V2.4.4.2已解決此問題
 
 ## @20170516 (V2.4.4.3)
 * 1)移除下拉選單同步 FOR 昊澐
 
 ## @20170622 (V2.4.5.1)
 * 1)使用MONGODB同步,安裝於
-	10.11.9.191 (win2008)
-	10.11.42.37 (win2008)
+	* * 10.11.9.191 (win2008)
+	* * 10.11.42.37 (win2008)
 
 * 2)相關設定
 	--環境變數path新增
@@ -68,9 +68,9 @@ V2.4.4.2已解決此問題
 
 ## @20170712 (V2.4.5.2)	
 * 1)加入MONGODB名單更新通知
-	mongo 10.11.9.191:27017
-	mongo 10.11.42.37:27017
+	* * mongo 10.11.9.191:27017
+	* * mongo 10.11.42.37:27017
 * 2)DB資訊
-db: AutoBrowser
-collection: Products
-column: txt,ip,dtime
+	* * db: AutoBrowser
+	* * collection: Products
+	* * column: txt,ip,dtime
