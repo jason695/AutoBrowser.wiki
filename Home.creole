@@ -1,11 +1,13 @@
 Welcome to the AutoBrowser wiki!
-打卡記錄:
+# 打卡記錄:
 1.MAIL通知,寄件者為SQLDB@sinopac.com,透過10.11.6.34的DB發送
 2.LOG留存,路徑為C:\AutoBrowser_log\AutoBrowser_log.txt
 3.畫面備份,路徑為C:\AutoBrowser_log\screenYYYYMMDD.jpg
 
 ------------------------------
-修改記錄:
+***
+
+# 修改記錄:
 @20170201 (V2.4.3)
 1)在啟動時,取回檔案至本機(注意效能問題)
 2)下拉選單的讀檔順序為: 遠端1 > 遠端2 > 本機
@@ -75,3 +77,8 @@ V2.4.4.2已解決此問題
 db: AutoBrowser
 collection: Products
 column: txt,ip,dtime
+***
+
+***
+
+***
