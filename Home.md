@@ -70,7 +70,16 @@ net use \\@remoteHost @passWord /user:@userName
 * 1)加入MONGODB名單更新通知
 	* * mongo 10.11.9.191:27017
 	* * mongo 10.11.42.37:27017
+	* * mongo 10.11.34.59:27017
+	* * Server=jasons/10.11.9.191:27017,10.11.42.37:27017,10.11.34.59:27017
 * 2)DB資訊
 	* * db: AutoBrowser
 	* * collection: Products
 	* * column: txt,ip,dtime
+* 3)語法
+	use AutoBrowser
+	db.Products.find();
+	
+## @20170712 (V2.4.5.3)		
+* 1)加入新mongo主機
+* 2)新增TABLE:Products_log,新增&不刪除
