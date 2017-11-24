@@ -80,6 +80,6 @@ net use \\@remoteHost @passWord /user:@userName
 	use AutoBrowser
 	db.Products.find();
 	
-## @20170918 (V2.4.5.3)		
+## @20170712 (V2.4.5.3)		
 * 1)加入新mongo主機
 * 2)新增TABLE:Products_log,新增&不刪除
